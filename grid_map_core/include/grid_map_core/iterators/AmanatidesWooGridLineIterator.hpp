@@ -122,6 +122,9 @@ private:
   double tDeltaY_;
   double tMaxX_;
   double tMaxY_;
+  double startDifferenceX_;
+  double startDifferenceY_;
+  double entryT_;
 
   //! Map information needed to get position from iterator.
   Length mapLength_;

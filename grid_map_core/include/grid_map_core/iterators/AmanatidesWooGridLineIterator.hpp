@@ -45,11 +45,35 @@ public:
   AmanatidesWooGridLineIterator(const grid_map::GridMap & gridMap, const Index & start, const Index & end);
 
   /*!
+   * Copy constructor.
+   * @param other Iterator to copy.
+   */
+  AmanatidesWooGridLineIterator(const AmanatidesWooGridLineIterator& other) = default;  
+
+  /*!
    * Assignment operator.
    * @param iterator the iterator to copy data from.
    * @return a reference to *this.
    */
   AmanatidesWooGridLineIterator & operator=(const AmanatidesWooGridLineIterator & other);
+
+  /*!
+   * Move constructor.
+   * @param other Iterator to move from.
+   */
+   AmanatidesWooGridLineIterator(AmanatidesWooGridLineIterator&& other) = default;
+
+  /*!
+   * Move assignment.
+   * @param other Iterator to move from.
+   * @return Reference to this iterator.
+   */
+    AmanatidesWooGridLineIterator& operator=(AmanatidesWooGridLineIterator&& other) = default;
+
+  /*!
+   * Destructor.
+   */
+    ~AmanatidesWooGridLineIterator() = default;
 
   /*!
    * Compare to another iterator.

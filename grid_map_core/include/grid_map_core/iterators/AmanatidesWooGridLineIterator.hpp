@@ -55,7 +55,7 @@ public:
    * @param iterator the iterator to copy data from.
    * @return a reference to *this.
    */
-  AmanatidesWooGridLineIterator & operator=(const AmanatidesWooGridLineIterator & other);
+  AmanatidesWooGridLineIterator & operator=(const AmanatidesWooGridLineIterator & other) = default;
 
   /*!
    * Move constructor.

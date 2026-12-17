@@ -42,30 +42,6 @@ AmanatidesWooGridLineIterator::AmanatidesWooGridLineIterator(
   initialize(gridMap, start, end);
 }
 
-AmanatidesWooGridLineIterator & AmanatidesWooGridLineIterator::operator=(const AmanatidesWooGridLineIterator & other)
-{
-  index_ = other.index_;
-  start_ = other.start_;
-  end_ = other.end_;
-  startDifferenceX_ = other.startDifferenceX_;
-  startDifferenceY_ = other.startDifferenceY_;
-  unwrappedIndex_ = other.unwrappedIndex_;
-  unwrappedStart_ = other.unwrappedStart_;
-  unwrappedEnd_ = other.unwrappedEnd_;
-  indexIncrementDirection_ = other.indexIncrementDirection_;
-  tDeltaX_ = other.tDeltaX_;
-  tDeltaY_ = other.tDeltaY_;
-  tMaxX_ = other.tMaxX_;
-  tMaxY_ = other.tMaxY_;
-  entryT_ = other.entryT_;
-  mapLength_ = other.mapLength_;
-  mapPosition_ = other.mapPosition_;
-  resolution_ = other.resolution_;
-  bufferSize_ = other.bufferSize_;
-  bufferStartIndex_ = other.bufferStartIndex_;
-  return *this;
-}
-
 bool AmanatidesWooGridLineIterator::operator!=(const AmanatidesWooGridLineIterator & other) const
 {
   return (index_ != other.index_).any();
